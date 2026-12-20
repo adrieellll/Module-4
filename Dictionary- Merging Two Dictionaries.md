@@ -12,7 +12,21 @@ To write a Python program that merges **two dictionaries** and combines their ke
 ## 🧾 Program
 
 Add code here
+```
+dict1 = {'a': 1, 'b': 2, 'c': 3}
+dict2 = {'b': 20, 'd': 4}
+
+
+def merge():
+    merged_dict = {**dict1, **dict2}
+    return merged_dict
+
+result = merge()
+print("Merged Dictionary:", result)
+```
 
 ## Output
+<img width="543" height="300" alt="image" src="https://github.com/user-attachments/assets/e88a132a-f08c-4fe1-8d94-eca002f5aa50" />
 
 ## Result
+Successfully wrote a Python program that merges two dictionaries and combines their key-value pairs.
